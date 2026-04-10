@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Impede_publicacao</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(
+    TEXT(PublishStatus) = &quot;Published&quot;,
+    TEXT(ValidationStatus) &lt;&gt; &quot;Validated&quot;
+)</errorConditionFormula>
+    <errorMessage>O artigo só pode ser publicado com o status de validação &apos;Validado&apos;</errorMessage>
+</ValidationRule>

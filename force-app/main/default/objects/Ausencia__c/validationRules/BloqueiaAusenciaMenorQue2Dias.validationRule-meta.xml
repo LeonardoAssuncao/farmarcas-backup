@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>BloqueiaAusenciaMenorQue2Dias</fullName>
+    <active>true</active>
+    <errorConditionFormula>Data_de_Termino__c  -  Data_de_Inicio__c &lt;= 1</errorConditionFormula>
+    <errorMessage>Não é possível criar ausências com duração menor que 2 dias.</errorMessage>
+</ValidationRule>
